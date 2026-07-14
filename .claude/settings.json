@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.facebook.com)",
+      "WebFetch(domain:web.facebook.com)",
+      "WebFetch(domain:html.duckduckgo.com)",
+      "Bash(cp \"c:/Users/admin/Desktop/PERSO/Nijma/NijmaImages/\"* \"c:/Users/admin/Desktop/PERSO/Nijma/public/Assets/\")",
+      "Bash(npm run *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\admin\\Desktop\\PERSO\\Nijma\\NijmaImages"
+    ]
+  }
+}
